@@ -1,0 +1,14 @@
+# Local preview screenshots and test scripts
+*.png
+*.jpg
+*.jpeg
+*.webp
+verify_email.mjs
+*.test.*
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
