@@ -10,7 +10,7 @@ A single-file B2B HTML marketing email concept created as a portfolio sample for
 
 ## Files
 
-- `index.html` — Complete, self-contained HTML email (~24.8 KB, well under Gmail's 102 KB clipping limit).
+- `index.html` — Complete, self-contained HTML email (~22.2 KB, well under Gmail's 102 KB clipping limit).
 - `README.md` — Project overview, architecture notes, and manual testing checklist.
 
 ---
@@ -22,8 +22,8 @@ Each section in `index.html` is commented as a reusable module (`<!-- MODULE N: 
 1. **Hidden Preheader** — Inbox preview copy padded with zero-width non-joiner characters to prevent body text bleed.
 2. **Header** — Text-based `PrintPro` wordmark, commercial print shop descriptor, and seasonal edition label.
 3. **Hero** — Personalized greeting (`{{first_name}}` with ESP fallback notes for Mailchimp, Klaviyo, and HubSpot), headline, short B2B copy, and a bulletproof CTA button (`Get a quote` → `http://printproshop.onlinewebshop.net`).
-4. **Featured Products (3-Column Grid)** — Custom Calendars, Business Cards, and Flyers & Tarpaulins arranged in 3 equal-height table columns on desktop (600px) and stacked full-width on mobile (375px).
-5. **Promo Code Block** — Dashed-border seasonal offer voucher displaying code `HOLIDAY15` and expiry date (`[Expiry date]`).
+4. **Featured Products (Asymmetric 1+2 Press Sheet)** — Custom Calendars as a full-width lead row above two hairline-divided columns (Business Cards and Flyers & Tarpaulins) on desktop (600px), stacking cleanly into a single column on mobile (375px) with zero nested card boxes.
+5. **Promo Code Band** — Full-bleed Deep Pine (`#18473A`) press band featuring an unboxed monospace `HOLIDAY15` code and expiry date (`[Expiry date]`).
 6. **Footer** — Placeholder business address, links (including an unsubscribe placeholder ready for ESP merge tags), and portfolio credit line.
 
 ---
@@ -35,15 +35,15 @@ Each section in `index.html` is commented as a reusable module (`<!-- MODULE N: 
 - **Zero dependencies:** No JavaScript, flexbox, CSS Grid, external stylesheets, or frameworks.
 - **Outlook MSO support:** Includes VML/Office XML namespaces, 96 DPI scaling settings, a fixed 600px MSO wrapper table, and a VML `v:roundrect` bulletproof CTA button.
 - **Images-off resilience:** Pure HTML/CSS typographic layout with web-safe font stacks (`Georgia`, `Arial`, `Courier New`) and zero external image dependencies, ensuring full readability when images are blocked.
-- **Accessibility:** `lang="en"`, semantic heading hierarchy (`<h1>`, `<h2>`, `<h3>`), and high-contrast color pairings (single Deep Pine `#1B4D3E` accent with warm neutrals).
+- **Accessibility & Editorial Craft:** `lang="en"`, semantic heading hierarchy (`<h1>`, `<h2>`, `<h3>`), sentence-case untracked typography (no all-caps eyebrows or decorative middle-dot separators), and high-contrast color pairings (single Deep Pine `#18473A` accent with warm paper neutrals).
 
 ---
 
 ## Local Verification Completed
 
 - Rendered and visually inspected in headless Chromium (Microsoft Edge) at **600px** (desktop) and **375px** (mobile) in both light and dark color schemes.
-- Confirmed zero horizontal overflow (`scrollWidth === innerWidth`) at both 600px and 375px, equal-height 3-column alignment on desktop, and clean single-column stacking on mobile.
-- Audited file size (24.82 KB), markup constraints, and required content.
+- Confirmed zero horizontal overflow (`scrollWidth === innerWidth`) at both 600px and 375px, clean hairline alignment on desktop, and consistent single-column stacking on mobile.
+- Audited file size (22.23 KB), markup constraints, and required content.
 
 ---
 
